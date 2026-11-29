@@ -48,7 +48,7 @@ h1 span { display: block; font-size: .36em; line-height: 1.3; letter-spacing: -.
 .button { border: 1px solid var(--green); color: var(--dark); padding: .65rem 1rem; border-radius: .25rem; font-size: .9375rem; font-weight: 700; text-decoration: none; }
 .button:hover { text-decoration: underline; }
 .primary { background: var(--green); color: white; }
-.portrait { width: min(100%, 16.3rem); justify-self: center; padding: .55rem; background: #fdfefb; border: 1px solid #c8d9ca; box-shadow: 0 12px 30px #203d2720; }
+.portrait { width: min(100%, 13.5rem); justify-self: center; padding: .55rem; background: #fdfefb; border: 1px solid #c8d9ca; box-shadow: 0 12px 30px #203d2720; }
 .portrait img { display: block; width: 100%; height: auto; background: #e3ebe5; }
 .portrait figcaption { font-size: .8125rem; margin: .5rem .22rem .15rem; line-height: 1.4; }
 .section { padding-block: clamp(2.65rem, 6vw, 5rem); }
@@ -81,7 +81,7 @@ address p { margin-block: .65rem; }
 footer { padding-block: 1.05rem; color: var(--muted); font-size: .875rem; }
 @media (max-width: 735px) {
   .hero-inner, .split { grid-template-columns: 1fr; }
-  .portrait { justify-self: start; width: min(100%, 13rem); }
+  .portrait { justify-self: start; width: min(100%, 11.5rem); }
   .research-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 420px) {
