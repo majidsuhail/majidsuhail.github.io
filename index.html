@@ -9,7 +9,7 @@
   <meta property="og:description" content="Keeping fresh produce fresher, for longer: postharvest science, food preservation and food security research at The University of Agriculture, Peshawar.">
   <meta property="og:image" content="https://majidsuhail.github.io/majid-hashmi.jpg">
   <title>Prof. Dr. Majid Suhail Hashmi | Postharvest Research</title>
-  <link rel="stylesheet" href="styles.css?v=15">
+  <link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -42,8 +42,7 @@
           </div>
         </div>
         <figure class="portrait">
-          <img src="majid-hashmi.jpg" alt="Portrait of Prof. Dr. Majid Suhail Hashmi" width="200" height="220">
-          <figcaption><a href="https://aup.edu.pk/index.php/staff/dr-majid-suhail-hashmi">Photo · The University of Agriculture, Peshawar</a></figcaption>
+          <img src="majid-hashmi.jpg" alt="Portrait of Prof. Dr. Majid Suhail Hashmi" width="600" height="660">
         </figure>
       </div>
     </section>
@@ -404,6 +403,23 @@
       cards.forEach(function (c) { c.addEventListener('click', function (e) { e.preventDefault(); var id = c.getAttribute('href').slice(1); history.replaceState(null, '', '#' + id); show(id, true); }); });
       document.querySelectorAll('a[href^="#area-"]:not(.area-card)').forEach(function (a) { a.addEventListener('click', function () { show(a.getAttribute('href').slice(1), false); }); });
       if (location.hash.indexOf('#area-') === 0) show(location.hash.slice(1), true);
+    })();
+  </script>
+  <script>
+    (function () {
+      var h = document.querySelector('.hero h1'), c = document.querySelector('.hero-copy');
+      function fit() {
+        if (!h || !c) return;
+        h.style.fontSize = '';
+        if (window.innerWidth <= 760) return;
+        var max = parseFloat(getComputedStyle(document.documentElement).fontSize) * 4.4, size = max;
+        h.style.fontSize = size + 'px';
+        var ratio = c.clientWidth / h.scrollWidth;
+        if (ratio < 1) { size = Math.floor(size * ratio * 0.98); h.style.fontSize = size + 'px'; }
+      }
+      fit();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      window.addEventListener('resize', fit);
     })();
   </script>
 </body>

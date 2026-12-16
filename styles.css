@@ -68,7 +68,7 @@ nav a:hover, nav a[aria-current="page"] { background: var(--green-100); color: v
 .eyebrow { display: inline-flex; align-items: center; gap: .5rem; font-size: .8rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-300); margin-bottom: 1.2rem; }
 .eyebrow::before { content: ""; width: 1.8rem; height: 2px; background: var(--gold-500); }
 .hero h1 { color: #fff; font-size: clamp(2.1rem, 5vw, 3.7rem); font-weight: 550; line-height: 1.04; letter-spacing: -.03em; }
-.hero h1 .title { font-weight: 400; color: var(--gold-300); }
+.hero h1 .title { font-weight: inherit; color: inherit; }
 .tagline { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.2rem, 2.2vw, 1.55rem); color: #e2ddf5; margin-top: 1.2rem; }
 .intro { color: #d4cfea; font-size: clamp(1rem, 1.5vw, 1.12rem); max-width: 36rem; margin-top: 1rem; }
 .position { margin-top: 1.4rem; font-size: .95rem; color: #ece9f8; }
@@ -290,3 +290,6 @@ footer a { color: #c8c2e6; }
 }
 @media (max-width: 760px) { .research-grid { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { html { scroll-padding-top: 10.5rem; } .area-detail { scroll-margin-top: 10.5rem; } }
+
+.hero-copy { container-type: inline-size; min-width: 0; }
+@media (min-width: 761px) { .hero h1 { white-space: nowrap; font-size: min(7.6cqi, 4.4rem); } }
