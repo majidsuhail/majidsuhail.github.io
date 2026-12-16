@@ -294,3 +294,9 @@ footer a { color: #c8c2e6; }
 .hero-copy { container-type: inline-size; min-width: 0; }
 .hero h1 { white-space: nowrap; font-size: min(7cqi, 4.4rem); }
 .hero h1 { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-weight: 700; letter-spacing: -.01em; }
+
+.curriculum { margin-bottom: 1.25rem; border-left: 5px solid var(--gold-500); }
+.curriculum h3 { margin-bottom: .5rem; }
+.curriculum b { color: var(--green-900); }
+.curriculum small { display: block; color: var(--muted); font-size: .85rem; margin-top: .25rem; }
+.curriculum h3 { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; color: var(--green-950); }
