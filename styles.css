@@ -300,3 +300,4 @@ footer a { color: #c8c2e6; }
 .curriculum b { color: var(--green-900); }
 .curriculum small { display: block; color: var(--muted); font-size: .85rem; margin-top: .25rem; }
 .curriculum h3 { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; color: var(--green-950); }
+.nowrap { white-space: nowrap; }
