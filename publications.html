@@ -3,16 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Complete publication list of Prof. Dr. Majid Suhail Hashmi, Food Science and Technology, The University of Agriculture, Peshawar.">
+  <meta name="description" content="All 50 research publications of Prof. Dr. Majid Suhail Hashmi, Food Science and Technology, The University of Agriculture, Peshawar.">
+  <meta name="theme-color" content="#0a3d24">
   <title>Publications | Prof. Dr. Majid Suhail Hashmi</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="wrap header-inner">
-      <a class="brand" href="index.html">Majid S. Hashmi</a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">MH</span>Majid S. Hashmi</a>
       <nav aria-label="Main navigation">
+        <a href="index.html#about">About</a>
         <a href="index.html#research">Research</a>
         <a href="publications.html" aria-current="page">Publications</a>
         <a href="index.html#teaching">Teaching</a>
@@ -21,15 +23,20 @@
     </div>
   </header>
   <main id="main">
-    <section class="wrap section">
-      <div class="section-heading">
-        <p class="label">Academic record</p>
-        <h1 style="font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.04em;">Complete publication list</h1>
-        <p style="margin-top:1rem;max-width:52rem;"><strong>Total research publications: 50.</strong> This page provides the complete list of 50 research publications.</p>
-        <p><a href="https://docs.google.com/document/d/1CYDFqti1DL1BV2fHKKvLxoXcDh1Yp1df/edit?pli=1#heading=h.ygnejwcdbfy7">Full publication list</a> · <a href="https://orcid.org/0000-0003-0130-5773">ORCID</a> · <a href="https://scholar.google.com.pk/citations?user=ChaXNywAAAAJ">Google Scholar</a></p>
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Academic record</p>
+        <h1>All 50 publications</h1>
+        <p>Two decades of research on postharvest science, food preservation, product development and food quality, from my first papers in 2006 to the latest work in 2026.</p>
+        <p><a href="https://orcid.org/0000-0003-0130-5773">ORCID</a> · <a href="https://scholar.google.com.pk/citations?user=ChaXNywAAAAJ">Google Scholar</a> · <a href="https://docs.google.com/document/d/1CYDFqti1DL1BV2fHKKvLxoXcDh1Yp1df/edit">Publication list (Google Doc)</a></p>
       </div>
-
-      <ul class="papers" style="margin-top:2rem;">
+    </section>
+    <section class="wrap section">
+      <div class="toolbar">
+        <input class="search" id="q" type="search" placeholder="Search by title, author, journal or year…" aria-label="Search publications">
+        <span class="count" id="count" aria-live="polite">Showing all 50</span>
+      </div>
+      <ol class="full-list" id="list">
         <li><strong>1.</strong> Ahmad, N., Zafir, M., Butt, F., Mohsin, M., Song, Y., Khan, K., <strong>Hashmi, M. S.</strong>, Sebola, N. A., &amp; Khan, N. A. (2026). <a href="https://doi.org/10.3389/fanim.2026.2010217">Toward engineering ruminant and poultry gut microbiomes: an emerging function-first framework for rationally designed microbial consortia and precision substrates</a>. <em>Frontiers in Animal Science</em>, 7, 2010217.</li>
         <li><strong>2.</strong> Khan, S., <strong>Hashmi, M. S.</strong>, Ahmad, A., &amp; Ali, A. (2026). <a href="https://doi.org/10.1016/j.afres.2026.102351">Physicochemical stability, bioactive retention, and sensory quality of functional milk drink fortified with saffron and aloe vera gel</a>. <em>Applied Food Research</em>, 6(2), 102351.</li>
         <li><strong>3.</strong> Afzal, M., <strong>Hashmi, M. S.</strong>, &amp; Ali, M. (2026). <a href="https://doi.org/10.17582/journal.sja/2026/42.2.769.774">Determination of iodine content and quality evaluation of different brands of table salt available in Peshawar</a>. <em>Sarhad Journal of Agriculture</em>, 42(2), 769–774.</li>
@@ -80,11 +87,20 @@
         <li><strong>48.</strong> Muhammad, N., Shah, A. S., Riaz, A., Hashim, M. M., Mahmood, Z., &amp; <strong>Hashmi, M. S.</strong> (2007). Preparation and evaluation of pear glace at different stages of maturity. <em>Sarhad Journal of Agriculture</em>, 23(2), 305–308.</li>
         <li><strong>49.</strong> <strong>Hashmi, M. S.</strong>, Ayub, M., Zeb, A., Hashim, M., Alam, S., &amp; Riaz, A. (2006). Effect of chemical preservatives on the physico-chemical and nutritional evaluation of mango pulp stored at ambient temperature. <em>Sarhad Journal of Agriculture</em>, 22(4), 685–687.</li>
         <li><strong>50.</strong> Alam, S., Shah, H. U., <strong>Hashmi, M. S.</strong>, &amp; Suleman, M. (2006). Biochemical and microbiological studies of iron fortified whole wheat flour during storage. <em>Sarhad Journal of Agriculture</em>, 22(4), 673–679.</li>
-      </ul>
-
-      <p style="margin-top:1.5rem;color:var(--muted);">Updated 14 December 2026. The complete list contains 50 research publications.</p>
+      </ol>
+      <p class="note">Last updated 16 December 2026.</p>
     </section>
   </main>
-  <footer><div class="wrap">Prof. Dr. Majid Suhail Hashmi</div></footer>
+  <footer><div class="wrap"><span>© Prof. Dr. Majid Suhail Hashmi</span><a href="index.html">← Back to home</a></div></footer>
+  <script>
+    (function () {
+      var q = document.getElementById('q'), items = document.querySelectorAll('#list li'), c = document.getElementById('count');
+      q.addEventListener('input', function () {
+        var t = q.value.trim().toLowerCase(), n = 0;
+        items.forEach(function (li) { var show = !t || li.textContent.toLowerCase().indexOf(t) > -1; li.hidden = !show; if (show) n++; });
+        c.textContent = t ? 'Showing ' + n + ' of ' + items.length : 'Showing all ' + items.length;
+      });
+    })();
+  </script>
 </body>
 </html>
