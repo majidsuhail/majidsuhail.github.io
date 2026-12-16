@@ -293,3 +293,4 @@ footer a { color: #c8c2e6; }
 
 .hero-copy { container-type: inline-size; min-width: 0; }
 @media (min-width: 761px) { .hero h1 { white-space: nowrap; font-size: min(7.6cqi, 4.4rem); } }
+.hero h1 { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-weight: 700; letter-spacing: -.01em; }
