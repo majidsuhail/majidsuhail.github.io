@@ -429,3 +429,17 @@ nav a { font-size: .88rem; padding: .4rem .7rem; }
 @media (max-width: 760px) { nav a { font-size: min(3.3vw, 13px); padding: .2em .45em; } }
 @media (max-width: 760px) { .profiles { flex-wrap: nowrap; gap: .35rem; } .profiles .chip { flex: none; white-space: nowrap; font-size: min(3.4vw, 14px); padding: .4em .7em; } }
 @media (max-width: 760px) { #postdoctoral-research h3, .talks h3 { white-space: nowrap; letter-spacing: -.01em; } #postdoctoral-research h3 { font-size: min(3.75vw, 1.3rem); } .talks h3 { font-size: min(3.9vw, 1.1rem); } }
+
+/* ===== Tighter spacing between sections ===== */
+.section { padding-block: clamp(2rem, 4.5vw, 3.6rem); }
+.section-head { margin-bottom: 1.5rem; }
+.stats + .section { padding-top: clamp(2.2rem, 4.5vw, 3.2rem); }
+html { scroll-padding-top: 3.8rem; }
+.lab-feature, .area-detail { scroll-margin-top: 4.5rem; }
+@media (max-width: 760px) {
+  .section { padding-block: 1.8rem; }
+  html { scroll-padding-top: 4.6rem; }
+  .lab-feature, .area-detail { scroll-margin-top: 5.2rem; }
+}
+.lab-feature, .area-detail { scroll-margin-top: 3.8rem; } @media (max-width: 760px) { .lab-feature, .area-detail { scroll-margin-top: 4.6rem; } }
+.lab-feature, .area-detail { scroll-margin-top: .5rem; } @media (max-width: 760px) { .lab-feature, .area-detail { scroll-margin-top: .5rem; } }
