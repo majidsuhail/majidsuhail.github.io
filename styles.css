@@ -325,3 +325,25 @@ footer a { color: #c8c2e6; }
 .lab-fig.tall img { aspect-ratio: 3 / 4; }
 @media (max-width: 900px) { .lab-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lab-fig.tall img { aspect-ratio: 4 / 3; } }
 @media (max-width: 760px) { .lab-intro { grid-template-columns: 1fr; } .lab-facts { grid-template-columns: 1fr 1fr 1fr; } .lab-fig.wide { grid-column: span 2; } }
+.about-photo { margin: 1.6rem 0 0; }
+.about-photo img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 40%; }
+.about-photo figcaption, .lab-fig figcaption { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.about-photo figcaption { font-size: .86rem; color: var(--muted); margin-top: .5rem; }
+.lab-intro > .lab-fig + .lab-fig, .lab-intro .imran { margin-top: 1rem; }
+.lab-fig.imran img { aspect-ratio: 4 / 3; object-position: 50% 30%; }
+@media (max-width: 760px) { .about-photo figcaption, .lab-fig figcaption { white-space: normal; } }
+/* Photos stretch to fill the leftover column space */
+#about .split { align-items: stretch; }
+#about .split > div:first-child { display: flex; flex-direction: column; }
+.about-photo { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.about-photo img { flex: 1; height: 100%; min-height: 240px; aspect-ratio: auto; }
+.lab-intro { align-items: stretch; }
+.lab-side { display: flex; flex-direction: column; }
+.lab-fig.imran { flex: 1; display: flex; flex-direction: column; }
+.lab-fig.imran a { flex: 1; min-height: 200px; }
+.lab-fig.imran img { height: 100%; aspect-ratio: auto; }
+@media (max-width: 760px) { .about-photo img { flex: none; aspect-ratio: 16 / 9; min-height: 0; } .lab-fig.imran img { aspect-ratio: 4 / 3; height: auto; } .lab-fig.imran a { min-height: 0; } }
+.lab-fig.plaque img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 55%; }
+.lab-fig.imran a { min-height: 180px; }
+.about-photo img { min-height: 220px; }
+@media (max-width: 760px) { .lab-fig.plaque img { aspect-ratio: auto; object-fit: contain; } }
