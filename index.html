@@ -535,9 +535,12 @@
       var nav = document.querySelector('.nav-wrap nav'), b = document.querySelector('.nav-more');
       if (!nav || !b) return;
       function check() { var open = nav.classList.contains('open'); nav.classList.remove('open'); var more = nav.scrollHeight > nav.clientHeight + 2; if (open) nav.classList.add('open'); b.hidden = !more && !open; }
-      b.addEventListener('click', function () { var o = nav.classList.toggle('open'); b.setAttribute('aria-expanded', o); b.setAttribute('aria-label', o ? 'Show fewer menu items' : 'Show all menu items'); });
-      nav.addEventListener('click', function (e) { if (e.target.closest('a') && nav.classList.contains('open')) { nav.classList.remove('open'); b.setAttribute('aria-expanded', false); } });
-      window.addEventListener('resize', check); if (document.fonts) document.fonts.ready.then(check); check();
+      var hdr = document.querySelector('.header');
+      function pad() { setTimeout(function () { document.documentElement.style.scrollPaddingTop = (hdr.offsetHeight + 10) + 'px'; }, 300); }
+      function set(o) { nav.classList.toggle('open', o); b.setAttribute('aria-expanded', o); b.setAttribute('aria-label', o ? 'Hide the second menu line' : 'Show all menu items'); pad(); }
+      set(true); // all tabs shown by default; visitors can fold the second line away
+      b.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+      window.addEventListener('resize', function () { check(); pad(); }); if (document.fonts) document.fonts.ready.then(check); check();
     })();
   </script>
 </body>
