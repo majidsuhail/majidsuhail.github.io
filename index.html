@@ -73,14 +73,14 @@
   </script>
   <title>Prof. Dr. Majid Suhail Hashmi | Postharvest Research</title>
   <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-  <link rel="stylesheet" href="styles.css?v=33">
+  <link rel="stylesheet" href="styles.css?v=34">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="wrap header-inner">
       <div class="top-row"><a class="brand" href="#main"><img class="brand-logo" src="aup-monogram.png" alt="" width="40" height="40">Majid S. Hashmi</a><button class="theme-toggle" type="button" aria-label="Switch to night mode" title="Night mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div>
-      <nav aria-label="Main navigation">
+      <div class="nav-wrap"><nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#postharvest-lab">Postharvest Lab</a>
@@ -88,7 +88,7 @@
         <a href="#teaching">Teaching</a>
         <a href="#publications">Publications</a>
         <a href="#contact">Contact</a>
-      </nav>
+      </nav><button class="nav-more" type="button" aria-expanded="false" aria-label="Show all menu items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
     </div>
   </header>
 
@@ -522,6 +522,16 @@
       function label() { var d = r.getAttribute('data-theme') === 'dark'; b.setAttribute('aria-label', d ? 'Switch to day mode' : 'Switch to night mode'); b.title = d ? 'Day mode' : 'Night mode'; }
       label();
       b.addEventListener('click', function () { var d = r.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'; r.setAttribute('data-theme', d); try { localStorage.setItem('theme', d); } catch (e) {} label(); });
+    })();
+  </script>
+  <script>
+    (function () {
+      var nav = document.querySelector('.nav-wrap nav'), b = document.querySelector('.nav-more');
+      if (!nav || !b) return;
+      function check() { var open = nav.classList.contains('open'); nav.classList.remove('open'); var more = nav.scrollHeight > nav.clientHeight + 2; if (open) nav.classList.add('open'); b.hidden = !more && !open; }
+      b.addEventListener('click', function () { var o = nav.classList.toggle('open'); b.setAttribute('aria-expanded', o); b.setAttribute('aria-label', o ? 'Show fewer menu items' : 'Show all menu items'); });
+      nav.addEventListener('click', function (e) { if (e.target.closest('a') && nav.classList.contains('open')) { nav.classList.remove('open'); b.setAttribute('aria-expanded', false); } });
+      window.addEventListener('resize', check); if (document.fonts) document.fonts.ready.then(check); check();
     })();
   </script>
 </body>
