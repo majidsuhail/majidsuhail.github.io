@@ -347,3 +347,4 @@ footer a { color: #c8c2e6; }
 .lab-fig.imran a { min-height: 180px; }
 .about-photo img { min-height: 220px; }
 @media (max-width: 760px) { .lab-fig.plaque img { aspect-ratio: auto; object-fit: contain; } }
+.lab-fig.imran figcaption, .lab-fig.plaque figcaption { font-size: clamp(.68rem, 1vw, .8rem); text-overflow: clip; letter-spacing: -.005em; }
