@@ -425,3 +425,5 @@ nav a { font-size: .88rem; padding: .4rem .7rem; }
   .nav-more svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s; }
   nav.open + .nav-more svg { transform: rotate(180deg); }
 }
+@media (max-width: 760px) { nav { margin-left: -.35rem; max-height: 1.7rem; } nav.open { max-height: 8rem; } nav a { padding: .22rem .34rem; font-size: .78rem; letter-spacing: -.005em; } }
+@media (max-width: 760px) { nav a { font-size: min(3.3vw, 13px); padding: .2em .45em; } }
