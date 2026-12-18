@@ -427,3 +427,4 @@ nav a { font-size: .88rem; padding: .4rem .7rem; }
 }
 @media (max-width: 760px) { nav { margin-left: -.35rem; max-height: 1.7rem; } nav.open { max-height: 8rem; } nav a { padding: .22rem .34rem; font-size: .78rem; letter-spacing: -.005em; } }
 @media (max-width: 760px) { nav a { font-size: min(3.3vw, 13px); padding: .2em .45em; } }
+@media (max-width: 760px) { .profiles { flex-wrap: nowrap; gap: .35rem; } .profiles .chip { flex: none; white-space: nowrap; font-size: min(3.4vw, 14px); padding: .4em .7em; } }
