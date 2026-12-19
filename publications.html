@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://majidsuhail.github.io/publications.html">
   <title>Publications | Prof. Dr. Majid Suhail Hashmi</title>
   <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-  <link rel="stylesheet" href="styles.css?v=48">
+  <link rel="stylesheet" href="styles.css?v=49">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -145,6 +145,15 @@
       }
       under(); window.addEventListener('resize', under);
       if (window.visualViewport) visualViewport.addEventListener('resize', under);
+    })();
+  </script>
+  <script>
+    // If the visible area is offset (zoom, browser bars), keep the header pinned to what the viewer actually sees.
+    (function () {
+      var h = document.querySelector('.header'), vv = window.visualViewport;
+      if (!h || !vv) return;
+      function pin() { var y = Math.max(0, vv.offsetTop); h.style.transform = y ? 'translateY(' + y + 'px)' : ''; }
+      vv.addEventListener('scroll', pin); vv.addEventListener('resize', pin); window.addEventListener('scroll', pin, { passive: true }); pin();
     })();
   </script>
 </body>

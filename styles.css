@@ -503,3 +503,4 @@ body { padding-top: var(--hdr-h, 3.7rem); }
 @media (max-width: 760px) { .header-inner { padding-top: 10px; } }
 /* Page drawn under the phone's status bar: add a status-bar-height band above the header content */
 html.under-status .header { padding-top: max(env(safe-area-inset-top, 0px), 28px); transition: padding-top .15s; }
+.header { transform: none; will-change: transform; }
