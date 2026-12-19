@@ -525,4 +525,4 @@ html[data-theme="dark"] .impact-stats .stat-title { color: var(--gold-300); }
 @media (max-width: 760px) { .impact-stats .policy-list li { font-size: 3.3vw; } }
 
 /* Gold line under the header ribbon */
-.header { border-bottom: 3px solid var(--gold-500, #f8c400); }
+.header { border-bottom: 1.5px solid var(--gold-500, #f8c400); }
