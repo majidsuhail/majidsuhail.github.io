@@ -523,3 +523,6 @@ html[data-theme="dark"] .impact-stats .stat-title { color: var(--gold-300); }
 .impact-stats .policy-list { gap: .2rem .8rem; }
 .impact-stats .policy-list li { white-space: nowrap; font-size: .76rem; }
 @media (max-width: 760px) { .impact-stats .policy-list li { font-size: 3.3vw; } }
+
+/* Gold line under the header ribbon */
+.header { border-bottom: 3px solid var(--gold-500, #f8c400); }
