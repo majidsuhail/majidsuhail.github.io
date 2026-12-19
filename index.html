@@ -73,7 +73,7 @@
   </script>
   <title>Prof. Dr. Majid Suhail Hashmi | Postharvest Research</title>
   <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-  <link rel="stylesheet" href="styles.css?v=47">
+  <link rel="stylesheet" href="styles.css?v=48">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -547,6 +547,20 @@
       set(true); // all tabs shown by default; visitors can fold the second line away
       b.addEventListener('click', function () { set(!nav.classList.contains('open')); });
       window.addEventListener('resize', function () { check(); pad(); }); if (document.fonts) document.fonts.ready.then(check); check();
+    })();
+  </script>
+  <script>
+    // Chrome on newer Android phones can draw the page underneath the status bar (camera area)
+    // when its address bar hides. Detect that and push the header below it.
+    (function () {
+      var r = document.documentElement;
+      function under() {
+        var touch = matchMedia('(max-width: 760px)').matches;
+        var gap = (screen.height || 0) - window.innerHeight;
+        r.classList.toggle('under-status', touch && gap < 30);
+      }
+      under(); window.addEventListener('resize', under);
+      if (window.visualViewport) visualViewport.addEventListener('resize', under);
     })();
   </script>
 </body>

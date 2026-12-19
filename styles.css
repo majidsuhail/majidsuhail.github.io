@@ -501,3 +501,5 @@ body { padding-top: var(--hdr-h, 3.7rem); }
 /* Keep the photo and name below the camera cut-out / status bar */
 .header { padding-top: env(safe-area-inset-top, 0px); padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
 @media (max-width: 760px) { .header-inner { padding-top: 10px; } }
+/* Page drawn under the phone's status bar: add a status-bar-height band above the header content */
+html.under-status .header { padding-top: max(env(safe-area-inset-top, 0px), 28px); transition: padding-top .15s; }
