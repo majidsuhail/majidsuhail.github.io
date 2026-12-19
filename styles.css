@@ -443,3 +443,16 @@ html { scroll-padding-top: 3.8rem; }
 }
 .lab-feature, .area-detail { scroll-margin-top: 3.8rem; } @media (max-width: 760px) { .lab-feature, .area-detail { scroll-margin-top: 4.6rem; } }
 .lab-feature, .area-detail { scroll-margin-top: .5rem; } @media (max-width: 760px) { .lab-feature, .area-detail { scroll-margin-top: .5rem; } }
+
+/* Research IDs */
+.ids { margin: 1rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1.2rem; font-size: .92rem; }
+.ids > div { display: contents; }
+.ids dt { color: var(--muted); font-weight: 600; }
+.ids dd { margin: 0; font-family: ui-monospace, "DM Mono", Menlo, Consolas, monospace; font-size: .9em; letter-spacing: .02em; }
+.ids dd a { text-decoration: none; }
+.ids dd a:hover { text-decoration: underline; }
+@media (max-width: 760px) {
+  .profiles { gap: .28rem; }
+  .profiles .chip { font-size: min(2.95vw, 14px); padding: .4em .62em; }
+  .ids { font-size: min(3.6vw, .92rem); gap: .3rem .9rem; }
+}
