@@ -538,3 +538,15 @@ html[data-theme="dark"] .impact-stats .stat-title { color: var(--gold-300); }
 .lab-gallery .lab-fig figcaption { white-space: normal; overflow: visible; }
 .lab-fig.imran img { object-position: 50% 0; }
 @media (max-width: 760px) { .lab-fig.imran img { aspect-ratio: 1 / 1; } }
+
+/* Research profiles as small round icons */
+.profiles.profile-icons { display: flex; flex-wrap: nowrap; gap: .7rem; align-items: center; }
+.pico { flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; text-decoration: none; color: #fff; font: 700 17px/1 Arial, Helvetica, sans-serif; box-shadow: 0 2px 6px rgba(23,12,69,.18); transition: transform .15s, box-shadow .15s; overflow: hidden; }
+.pico:hover, .pico:focus-visible { transform: translateY(-2px); box-shadow: 0 5px 12px rgba(23,12,69,.28); }
+.pico svg { width: 24px; height: 24px; }
+.pico.scholar { background: #4285f4; }
+.pico.scopus { background: #e9711c; }
+.pico.orcid { background: #a6ce39; }
+.pico.linkedin { background: #0a66c2; font-size: 19px; }
+.pico.fst { background: #fff; border: 1px solid #ddd; }
+.pico.fst img { width: 100%; height: 100%; object-fit: contain; }
