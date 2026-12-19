@@ -506,3 +506,4 @@ html.under-status .header { padding-top: max(env(safe-area-inset-top, 0px), 28px
 .header { transform: none; will-change: transform; }
 .impact-card .granted { color: var(--gold-300); font-weight: 700; letter-spacing: .02em; }
 .impact-stats .stat-link { display: block; margin-top: .55rem; font-size: .86rem; font-weight: 600; }
+.impact-stats .stat-links { display: flex; flex-wrap: wrap; gap: .25rem .9rem; margin-top: .6rem; font-size: .86rem; font-weight: 600; color: inherit; }
