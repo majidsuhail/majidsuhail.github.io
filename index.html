@@ -73,7 +73,7 @@
   </script>
   <title>Prof. Dr. Majid Suhail Hashmi | Postharvest Research</title>
   <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-  <link rel="stylesheet" href="styles.css?v=45">
+  <link rel="stylesheet" href="styles.css?v=46">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -542,7 +542,7 @@
       if (!nav || !b) return;
       function check() { var open = nav.classList.contains('open'); nav.classList.remove('open'); var more = nav.scrollHeight > nav.clientHeight + 2; if (open) nav.classList.add('open'); b.hidden = !more && !open; }
       var hdr = document.querySelector('.header');
-      function pad() { setTimeout(function () { document.documentElement.style.scrollPaddingTop = hdr.offsetHeight + 'px'; }, 300); }
+      function pad() { document.body.style.setProperty('--hdr-h', hdr.offsetHeight + 'px'); setTimeout(function () { document.documentElement.style.scrollPaddingTop = hdr.offsetHeight + 'px'; document.body.style.setProperty('--hdr-h', hdr.offsetHeight + 'px'); }, 300); }
       function set(o) { nav.classList.toggle('open', o); b.setAttribute('aria-expanded', o); b.setAttribute('aria-label', o ? 'Hide the second menu line' : 'Show all menu items'); pad(); }
       set(true); // all tabs shown by default; visitors can fold the second line away
       b.addEventListener('click', function () { set(!nav.classList.contains('open')); });

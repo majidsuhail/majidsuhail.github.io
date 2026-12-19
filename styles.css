@@ -492,3 +492,9 @@ html[data-theme="dark"] .header { background: rgba(14, 8, 40, .96); }
   .stats + .section { padding-top: 1.4rem; }
 }
 @media (max-width: 760px) { .stats + .section { padding-top: 11px; } .lab-feature { scroll-margin-top: -15px; } }
+
+/* ===== Fixed header (stays fully visible while scrolling on all phones) ===== */
+.header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; -webkit-backdrop-filter: none; backdrop-filter: none; background: #170c45; transform: translateZ(0); }
+html[data-theme="dark"] .header { background: #100830; }
+body { padding-top: var(--hdr-h, 3.7rem); }
+@media (max-width: 760px) { body { padding-top: var(--hdr-h, 6.9rem); } }
