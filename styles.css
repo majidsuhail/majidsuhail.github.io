@@ -550,3 +550,7 @@ html[data-theme="dark"] .impact-stats .stat-title { color: var(--gold-300); }
 .pico.linkedin { background: #0a66c2; font-size: 19px; }
 .pico.fst { background: #fff; border: 1px solid #ddd; }
 .pico.fst img { width: 100%; height: 100%; object-fit: contain; }
+.pico.researchgate { background: #00ccbb; font-size: 16px; letter-spacing: -.5px; }
+.pico.researchgate sup { font-size: 10px; vertical-align: 6px; }
+.pico.fst { background: var(--green-800, #29166f); border: 0; }
+@media (max-width: 380px) { .profiles.profile-icons { gap: .55rem; } .pico { width: 40px; height: 40px; } }
