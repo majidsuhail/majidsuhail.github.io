@@ -481,3 +481,14 @@ html[data-theme="dark"] .header { background: rgba(14, 8, 40, .96); }
   .brand-text small { font-size: min(2.9vw, .72rem); }
   .header nav { background: rgba(255,255,255,.05); border-radius: .6rem; }
 }
+
+/* ===== Phone spacing: ribbon lower, photo and sections closer ===== */
+@media (max-width: 760px) {
+  .header-inner { padding-top: calc(env(safe-area-inset-top, 0px) + 8px); }
+  .hero-inner { padding-top: 11px; gap: 1.2rem; }
+  .page-hero .wrap { padding-top: 11px; }
+  .section { padding-top: 11px; padding-bottom: 1.6rem; }
+  .tinted > .section, .contact > .section { padding-top: 11px; }
+  .stats + .section { padding-top: 1.4rem; }
+}
+@media (max-width: 760px) { .stats + .section { padding-top: 11px; } .lab-feature { scroll-margin-top: -15px; } }
