@@ -507,3 +507,19 @@ html.under-status .header { padding-top: max(env(safe-area-inset-top, 0px), 28px
 .impact-card .granted { color: var(--gold-300); font-weight: 700; letter-spacing: .02em; }
 .impact-stats .stat-link { display: block; margin-top: .55rem; font-size: .86rem; font-weight: 600; }
 .impact-stats .stat-links { display: flex; flex-wrap: wrap; gap: .25rem .9rem; margin-top: .6rem; font-size: .86rem; font-weight: 600; color: inherit; }
+
+/* Innovation stat cards: title, number, details */
+.impact-stats > li { display: flex; flex-direction: column; }
+.impact-stats .stat-title { font: 700 .8rem var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--gold-600); margin: 0 0 .5rem; }
+html[data-theme="dark"] .impact-stats .stat-title { color: var(--gold-300); }
+.impact-stats > li > span { display: block; margin-top: .35rem; font-size: .9rem; line-height: 1.45; }
+.policy-list { list-style: disc; padding-left: 1.1rem; margin: .5rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: .2rem 1.1rem; font-size: .8rem; line-height: 1.35; }
+.policy-list li::marker { color: var(--gold-500); }
+.policy-list a { font-weight: 600; text-decoration: none; }
+.policy-list a:hover { text-decoration: underline; }
+@media (max-width: 900px) and (min-width: 761px) { .policy-list { grid-template-columns: 1fr; } }
+.impact-stats .policy-list li { all: unset; display: list-item; padding: 0; margin: 0; background: none; border: 0; box-shadow: none; min-height: 0; font-size: .8rem; line-height: 1.35; }
+.impact-stats .policy-list li::before { content: none; }
+.impact-stats .policy-list { gap: .2rem .8rem; }
+.impact-stats .policy-list li { white-space: nowrap; font-size: .76rem; }
+@media (max-width: 760px) { .impact-stats .policy-list li { font-size: 3.3vw; } }
