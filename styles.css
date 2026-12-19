@@ -498,3 +498,6 @@ html[data-theme="dark"] .header { background: rgba(14, 8, 40, .96); }
 html[data-theme="dark"] .header { background: #100830; }
 body { padding-top: var(--hdr-h, 3.7rem); }
 @media (max-width: 760px) { body { padding-top: var(--hdr-h, 6.9rem); } }
+/* Keep the photo and name below the camera cut-out / status bar */
+.header { padding-top: env(safe-area-inset-top, 0px); padding-left: env(safe-area-inset-left, 0px); padding-right: env(safe-area-inset-right, 0px); }
+@media (max-width: 760px) { .header-inner { padding-top: 10px; } }
